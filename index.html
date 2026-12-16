@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Brasa &amp; Burguer · Burgueria artesanal e petiscaria</title>
+<meta name="description" content="Hambúrguer artesanal feito na brasa e o maior churrasquinho dos Bancários, em João Pessoa. Todos os dias, das 17h30 às 23h. Venha nos visitar!">
+<meta name="theme-color" content="#120403">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Brasa &amp; Burguer · Burgueria artesanal e petiscaria">
+<meta property="og:description" content="Hambúrguer artesanal feito na brasa. Todos os dias, das 17h30 às 23h. Venha nos visitar!">
+<meta property="og:image" content="https://brasaeburguer.vercel.app/capa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--fogo:#ff5a00;--verm:#ff2a1a;--ouro:#ffc61a;--txt:#fff;--sub:#ffe2c4;--card:rgba(46,13,6,.9);--borda:rgba(255,140,40,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{background:#120403;scroll-behavior:smooth}
+body{font-family:Barlow,system-ui,sans-serif;color:var(--txt);min-height:100vh;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(120% 55% at 50% 108%,rgba(255,60,0,.5),transparent 70%),radial-gradient(90% 40% at 50% -5%,rgba(255,170,0,.22),transparent 70%),linear-gradient(180deg,#1d0705,#120403 60%,#2a0a03)}
+#fx{position:fixed;left:0;top:0;width:100%;height:100lvh;z-index:0;pointer-events:none}
+main{position:relative;z-index:1;max-width:460px;margin:0 auto;padding:26px 18px 150px}
+h1,h2{font-family:'Alfa Slab One',Impact,sans-serif;font-weight:400;text-transform:uppercase}
+.topo{text-align:center}
+.logo{width:min(310px,84vw);height:auto;display:block;margin:0 auto;filter:drop-shadow(0 0 26px rgba(255,110,0,.55))}
+.desde{display:inline-block;margin-top:10px;padding:5px 14px;border-radius:99px;background:linear-gradient(90deg,var(--ouro),var(--fogo));color:#2a0800;font-weight:800;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
+h1{font-size:clamp(25px,7.4vw,33px);line-height:1.12;margin-top:16px;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+h1 span{display:block;background:linear-gradient(90deg,var(--ouro),var(--fogo) 60%,var(--verm));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))}
+.topo p{color:var(--sub);margin:10px auto 0;line-height:1.45;max-width:36ch;font-size:16.5px}
+.status{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:8px 16px;border-radius:99px;background:var(--card);border:1.5px solid var(--borda);font-size:14.5px;font-weight:700}
+.status i{width:9px;height:9px;border-radius:50%;background:#a58a7c}
+.status.on i{background:#3dff7a;box-shadow:0 0 10px #3dff7a}
+.links{display:grid;gap:11px;margin-top:22px}
+.btn{display:grid;grid-template-columns:42px 1fr 42px;align-items:center;min-height:66px;padding:10px 12px;border-radius:16px;background:var(--card);border:1.5px solid var(--borda);color:var(--txt);text-decoration:none;text-align:center;transition:transform .15s,box-shadow .15s}
+.btn svg{width:26px;height:26px;margin:0 auto;fill:none;stroke:var(--ouro);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.btn b{display:block;font-size:17.5px}
+.btn small{display:block;color:var(--sub);font-size:13.5px}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 26px rgba(255,90,0,.35)}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible,.seta:focus-visible{outline:3px solid var(--ouro);outline-offset:2px}
+.btn.zap{background:linear-gradient(100deg,#ffd21f,#ff8a00 55%,#ff3d12);border:0;color:#2a0800;box-shadow:0 8px 30px rgba(255,90,0,.55)}
+.btn.zap svg{stroke:#2a0800}.btn.zap small{color:#4a1500;font-weight:500}
+.btn.ig{background:linear-gradient(100deg,#f9a825,#e8326b 55%,#a533c8);border:0;color:#fff;box-shadow:0 6px 22px rgba(232,50,107,.4)}
+.btn.ig svg,.btn.fb svg{stroke:#fff}.btn.ig small,.btn.fb small{color:#fff;opacity:.92}
+.btn.fb{background:linear-gradient(100deg,#2a8bff,#1456d9);border:0;color:#fff;box-shadow:0 6px 22px rgba(30,100,240,.4)}
+.btn.waze{background:linear-gradient(100deg,#35d6ff,#1aa5e6);border:0;color:#04202c}
+.btn.waze svg{stroke:#04202c}.btn.waze small{color:#06394f;font-weight:500}
+.selos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
+.selo{background:var(--card);border-radius:14px;padding:14px 10px;text-align:center;border:1.5px solid var(--borda)}
+.selo b{display:block;font-family:'Alfa Slab One',Impact,sans-serif;font-weight:400;color:var(--ouro);font-size:19px;text-shadow:0 0 14px rgba(255,150,0,.45)}
+.selo span{color:var(--sub);font-size:13.5px}
+h2{font-size:22px;text-align:center;margin:36px 0 14px;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+h2 em{font-style:normal;color:var(--ouro)}
+.visita{margin-top:34px;padding:22px 16px 18px;border-radius:22px;text-align:center;background:linear-gradient(160deg,rgba(255,90,0,.3),rgba(60,10,4,.92) 55%);border:2px solid var(--fogo);box-shadow:0 0 34px rgba(255,90,0,.4)}
+.visita .tag{display:inline-block;padding:5px 14px;border-radius:99px;background:var(--ouro);color:#2a0800;font-weight:800;font-size:12.5px;letter-spacing:.07em;text-transform:uppercase}
+.visita h2{margin:12px 0 8px;font-size:clamp(25px,7.4vw,31px)}
+.visita p{color:var(--sub);line-height:1.5;font-size:16px}
+.info{display:grid;gap:10px;margin:16px 0}
+.info div{background:rgba(0,0,0,.35);border:1px solid var(--borda);border-radius:14px;padding:12px;line-height:1.4}
+.info b{display:block;color:var(--ouro);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:3px}
+.info span{font-size:16.5px;font-weight:700}
+.info small{display:block;color:var(--sub);font-size:13.5px;margin-top:2px}
+.mapas{display:grid;gap:10px}
+.carrossel{position:relative;margin:0 -18px}
+.pista{position:relative;overflow:hidden;aspect-ratio:1/.975;touch-action:pan-y;cursor:grab}
+.pista>*{position:absolute;user-select:none;-webkit-user-drag:none;top:0;left:11%;width:78%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;background:#1d0705;border:2px solid var(--borda);box-shadow:0 10px 30px rgba(0,0,0,.5);transition:transform .45s ease,opacity .45s}
+.seta{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:44px;height:44px;border-radius:50%;border:2px solid var(--ouro);background:rgba(18,4,3,.9);color:var(--ouro);display:grid;place-items:center;cursor:pointer}
+.seta svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.seta.ant{left:8px}.seta.prox{right:8px}
+.fim{margin-top:10px;text-align:center}
+.fim .btn{margin-bottom:18px}
+footer{text-align:center;color:var(--sub);font-size:13.5px;margin-top:18px;line-height:1.7;text-shadow:0 1px 4px #000}
+footer a{color:#ff8a1a;font-weight:800;text-decoration:none}
+@media(min-width:900px){
+ main{max-width:1040px;padding-top:48px}
+ .hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:stretch}
+ .topo{display:flex;flex-direction:column;justify-content:center;align-items:center}
+ .logo{width:370px}
+ .links{margin-top:0;align-content:center}
+ .selos{grid-template-columns:repeat(4,1fr)}
+ .visita{display:grid;grid-template-columns:1fr 1fr;gap:10px 36px;text-align:left;padding:30px 34px;align-items:center}
+ .visita .txt{text-align:center}
+ .visita h2{text-align:center}
+ .visita .col{display:grid;gap:12px}
+ .info{margin:0}
+ .carrossel{margin:0;padding:0 56px}
+ .pista{aspect-ratio:auto;height:370px}
+ .pista>*{left:calc((100% - 36px)/3 + 18px);width:calc((100% - 36px)/3);height:100%}
+ .seta.ant{left:0}.seta.prox{right:0}
+ .fim{max-width:460px;margin-left:auto;margin-right:auto}
+}
+@media(prefers-reduced-motion:reduce){#fx{display:none}}
+</style>
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<main>
+<div class="hero">
+ <header class="topo">
+  <img class="logo" src="logo.png" alt="Brasa &amp; Burguer">
+  <span class="desde">🔥 Desde 30/04/26</span>
+  <h1>Hambúrguer artesanal <span>feito na brasa</span></h1>
+  <p>Burgueria artesanal e petiscaria. Fala comigo, bebê! 🎙️</p>
+  <div class="status" id="status"><i></i><span>Todos os dias, 17h30 às 23h</span></div>
+ </header>
+ <nav class="links" aria-label="Links">
+  <a class="btn zap" target="_blank" rel="noopener" href="#visita" id="irvisita">
+   <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.200-7-11.500a7 7 0 0 1 14 0C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>
+   <span><b>Venha nos visitar!</b><small>Te esperamos todos os dias</small></span></a>
+  <a class="btn zap" target="_blank" rel="noopener" href="https://www.instagram.com/brasaeburguerjp/">
+   <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.500 6.500h.01"/></svg>
+   <span><b>Instagram</b><small>@brasaeburguerjp</small></span></a>
+  <a class="btn zap" target="_blank" rel="noopener" href="https://www.facebook.com/profile.php?id=61586391524769">
+   <svg viewBox="0 0 24 24"><path d="M14 8.500h2.500V5H14a3.500 3.500 0 0 0-3.500 3.500V11H8v3.500h2.500V21H14v-6.500h2.500L17 11h-3V8.500z"/></svg>
+   <span><b>Facebook</b><small>Siga a gente</small></span></a>
+ </nav>
+</div>
+
+<section class="selos" aria-label="O que servimos">
+ <div class="selo"><b>NA BRASA</b><span>hambúrguer artesanal</span></div>
+ <div class="selo"><b>CHURRASQUINHO</b><span>o maior dos Bancários</span></div>
+ <div class="selo"><b>PETISCARIA</b><span>pra dividir</span></div>
+ <div class="selo"><b>TODO DIA</b><span>17h30 às 23h</span></div>
+</section>
+
+<h2>Direto da brasa 🔥</h2>
+<div class="carrossel" id="c1">
+ <button class="seta ant" type="button" aria-label="Foto anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+ <div class="pista">
+  <img src="p1.jpg" alt="Hambúrgueres artesanais na grelha" draggable="false">
+  <img src="p2.jpg" alt="Hambúrgueres com carne desfiada e cheddar" draggable="false">
+  <img src="p3.jpg" alt="Hambúrgueres com carne desfiada e cebola grelhada" draggable="false">
+  <img src="p4.jpg" alt="Hambúrguer com bacon, cheddar e onion rings" draggable="false">
+  <img src="p5.jpg" alt="Hambúrguer com carne desfiada e cheddar" draggable="false">
+ </div>
+ <button class="seta prox" type="button" aria-label="Próxima foto"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+
+<h2>Veja o clima da casa 🎥</h2>
+<div class="carrossel" id="c2">
+ <button class="seta ant" type="button" aria-label="Vídeo anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+ <div class="pista">
+  <video src="v1.mp4" poster="v1.jpg" muted loop playsinline preload="metadata"></video>
+  <video src="v2.mp4" poster="v2.jpg" muted loop playsinline preload="metadata"></video>
+  <video src="v3.mp4" poster="v3.jpg" muted loop playsinline preload="metadata"></video>
+  <video src="v4.mp4" poster="v4.jpg" muted loop playsinline preload="metadata"></video>
+  <video src="v5.mp4" poster="v5.jpg" muted loop playsinline preload="metadata"></video>
+  <video src="v6.mp4" poster="v6.jpg" muted loop playsinline preload="metadata"></video>
+ </div>
+ <button class="seta prox" type="button" aria-label="Próximo vídeo"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+
+<section class="visita" id="visita">
+ <div class="txt">
+  <span class="tag">Atendimento presencial</span>
+  <h2>Venha nos <em>visitar!</em></h2>
+  <p>Sinta o cheiro da brasa e venha saborear o hambúrguer artesanal e o churrasquinho com a gente. A mesa está te esperando!</p>
+ </div>
+ <div class="col">
+  <div class="info">
+   <div><b>Endereço</b><span>Rua Professora Maria Lianza, 807</span><small>Bairro Bancários · por trás da Igreja Santo Antônio · João Pessoa-PB</small></div>
+   <div><b>Funcionamento</b><span>Todos os dias, das 17h30 às 23h</span><small>Te esperamos!</small></div>
+  </div>
+  <div class="mapas">
+   <a class="btn zap" target="_blank" rel="noopener" href="https://www.google.com/maps/place/Brasa+Burguer+-+R.+Profa.+Maria+Lianza,+807+-+Jardim+Cidade+Universit%C3%A1ria,+Jo%C3%A3o+Pessoa+-+PB,+58052-320/@-7.15525,-34.8310585,17z/data=!3m1!4b1!4m6!3m5!1s0x7acc2f044af9f77:0xde1f74361a641823!8m2!3d-7.15525!4d-34.8310585!16s%2Fg%2F11f3nc7vr9">
+    <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.200-7-11.500a7 7 0 0 1 14 0C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>
+    <span><b>Abrir no Google Maps</b><small>Como chegar</small></span></a>
+   <a class="btn zap" target="_blank" rel="noopener" href="https://waze.com/ul?q=Rua%20Professora%20Maria%20Lianza%20807%2C%20Jo%C3%A3o%20Pessoa&navigate=yes">
+    <svg viewBox="0 0 24 24"><path d="M5 17c-1.500-1-2-3.500-1.500-6C4.500 6.500 8 4 12 4s7.500 2.500 8 7c.4 2.700-.7 5-2.500 6"/><path d="M8.500 17a2 2 0 1 0 4 0M13.500 17a2 2 0 1 0 4 0"/><path d="M9.500 10.500h.01M14.500 10.500h.01M9.500 13.500c1.500 1 3.500 1 5 0"/></svg>
+    <span><b>Abrir no Waze</b><small>Como chegar</small></span></a>
+  </div>
+ </div>
+</section>
+
+<footer>Brasa &amp; Burguer · Bancários, João Pessoa-PB<br>Todos os dias, das 17h30 às 23h<br><a target="_blank" rel="noopener" href="https://wa.me/5513996884284">Página criada por Logotop Design</a></footer>
+</main>
+<script>
+(function(){
+ function status(){
+  var p=new Intl.DateTimeFormat('en-US',{hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZone:'America/Fortaleza'}).formatToParts(new Date()),o={};
+  p.forEach(function(x){o[x.type]=x.value});
+  var min=+o.hour*60+ +o.minute,on=min>=1050&&min<1380,el=document.getElementById('status');
+  el.classList.toggle('on',on);
+  el.lastElementChild.textContent=on?'Aberto agora · até 23h':min<1050&&min>=300?'Fechado agora · abre às 17h30':'Fechado agora · abre às 17h30';
+ }
+ status();setInterval(status,60000);
+
+ function carrossel(raiz){
+  var box=raiz.querySelector('.pista'),vs=[].slice.call(box.children),total=vs.length,cur=0,pos=[];
+  function mostra(){
+   var larga=innerWidth>=900;
+   vs.forEach(function(v,i){
+    var k=((i-cur)%total+total+2)%total-2,salto=pos[i]!==undefined&&Math.abs(k-pos[i])>1;
+    v.style.transition=salto?'none':'';
+    v.style.transform='translateX(calc('+k*100+'% + '+k*(larga?18:10)+'px))';
+    v.style.opacity=Math.abs(k)>1?0:1;
+    pos[i]=k;
+    if(v.tagName==='VIDEO'){
+     if(Math.abs(k)<=(larga?1:0)){var pr=v.play();if(pr&&pr.catch)pr.catch(function(){})}else v.pause();
+    }
+   });
+  }
+  function anda(d){cur=(cur+d+total)%total;mostra()}
+  raiz.querySelector('.seta.ant').onclick=function(){anda(-1)};
+  raiz.querySelector('.seta.prox').onclick=function(){anda(1)};
+  var x0=null;
+  box.addEventListener('pointerdown',function(e){x0=e.clientX});
+  box.addEventListener('pointerup',function(e){if(x0!==null&&Math.abs(e.clientX-x0)>40)anda(e.clientX<x0?1:-1);x0=null});
+  box.addEventListener('pointercancel',function(){x0=null});
+  addEventListener('resize',mostra);
+  mostra();
+ }
+ carrossel(document.getElementById('c1'));
+ carrossel(document.getElementById('c2'));
+ var iv=document.getElementById('irvisita');
+ iv.removeAttribute('target');
+ iv.addEventListener('click',function(e){e.preventDefault();document.getElementById('visita').scrollIntoView({behavior:'smooth',block:'center'})});
+
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ var c=document.getElementById('fx'),x=c.getContext('2d'),W,H,fogo=[],fum=[],fag=[];
+ function sprite(a,b){var s=document.createElement('canvas');s.width=s.height=128;var g=s.getContext('2d'),r=g.createRadialGradient(64,64,0,64,64,64);r.addColorStop(0,a);r.addColorStop(1,b);g.fillStyle=r;g.fillRect(0,0,128,128);return s}
+ var S=[sprite('rgba(255,235,120,.95)','rgba(255,190,0,0)'),sprite('rgba(255,125,10,.85)','rgba(255,80,0,0)'),sprite('rgba(235,35,5,.7)','rgba(150,10,0,0)')];
+ var F=sprite('rgba(210,190,180,.24)','rgba(160,140,140,0)');
+ function size(){W=c.width=innerWidth;H=c.height=c.clientHeight}
+ addEventListener('resize',size);size();
+ var r=function(a,b){return a+Math.random()*(b-a)};
+ function nFogo(p){p.x=r(-20,W+20);p.y=H+r(0,30);p.t=0;p.v=r(.012,.024);p.s=r(34,78);p.vy=r(1.1,2.7);p.f=r(0,6.3);return p}
+ function nFum(p,i){p.lado=i%2;p.x=p.lado?W-r(-10,45):r(-10,45);p.y=H+r(0,60);p.t=0;p.v=r(.0022,.0042);p.s=r(90,170);p.vy=r(1,2);p.f=r(0,6.3);return p}
+ function nFag(p){p.x=r(0,W);p.y=H-r(0,50);p.t=0;p.v=r(.005,.013);p.s=r(1,2.6);p.vy=r(1.2,3.4);p.f=r(0,6.3);return p}
+ var nf=Math.min(150,Math.round(W/5)+40),i,p;
+ for(i=0;i<nf;i++){p=nFogo({});p.t=Math.random();fogo.push(p)}
+ for(i=0;i<64;i++){p=nFum({},i);p.t=Math.random();p.y=H-p.t*H;fum.push(p)}
+ for(i=0;i<34;i++){p=nFag({});p.t=Math.random();p.y-=p.t*H*.4;fag.push(p)}
+ var ant=0;
+ function quadro(ts){
+  requestAnimationFrame(quadro);
+  if(ts-ant<32)return;ant=ts;
+  x.clearRect(0,0,W,H);
+  x.globalCompositeOperation='source-over';
+  fum.forEach(function(p,i){
+   p.t+=p.v;p.y-=p.vy*1.6;p.f+=.02;p.x+=Math.sin(p.f)*.7+(p.lado?-.12:.12);
+   if(p.t>=1)nFum(p,i);
+   var s=p.s*(.7+p.t*1.6);x.globalAlpha=Math.sin(p.t*Math.PI)*.6;x.drawImage(F,p.x-s/2,p.y-s/2,s,s);
+  });
+  x.globalCompositeOperation='lighter';
+  fogo.forEach(function(p){
+   p.t+=p.v;p.y-=p.vy;p.f+=.12;p.x+=Math.sin(p.f)*.9;
+   if(p.t>=1)nFogo(p);
+   var s=p.s*(1-p.t*.75),k=p.t<.3?0:p.t<.6?1:2;
+   x.globalAlpha=(1-p.t)*.8;x.drawImage(S[k],p.x-s/2,p.y-s*.8,s,s*1.6);
+  });
+  fag.forEach(function(p){
+   p.t+=p.v;p.y-=p.vy;p.f+=.07;p.x+=Math.sin(p.f);
+   if(p.t>=1)nFag(p);
+   x.globalAlpha=1-p.t;x.fillStyle=p.t<.5?'#ffd24a':'#ff5a00';x.beginPath();x.arc(p.x,p.y,p.s,0,6.3);x.fill();
+  });
+  x.globalAlpha=1;
+ }
+ requestAnimationFrame(quadro);
+})();
+</script>
+</body>
+</html>
